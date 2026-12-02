@@ -1,0 +1,18 @@
+{
+  "schema": "tortipos-update-manifest/v1",
+  "algorithm": "Ed25519",
+  "key_id": "ISOMORFIA-UPDATE-2026-11",
+  "signed": {
+    "version": "1.6.0",
+    "url_descarga": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/tag/v1.6.0",
+    "artifacts": {
+      "win32": {
+        "qt_onedir": {
+          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.0/TORTIPOS-windows.zip",
+          "sha256": "e9bc5f39e3f39a200626f0e2a5b6e11475a294dff727331d745f39e0998e60e0"
+        }
+      }
+    }
+  },
+  "signature": "HjCu+zSaZaQl+Y0byJ6bqcob9NMegZJnGxXlWhQ+yI21CfGfkOddO8axk5W5u/bsP7ADk7dYXEOfzSXHmlx8Dg=="
+}
