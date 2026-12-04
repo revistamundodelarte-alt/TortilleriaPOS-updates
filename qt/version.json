@@ -1,18 +1,24 @@
 {
-  "schema": "tortipos-update-manifest/v1",
   "algorithm": "Ed25519",
   "key_id": "ISOMORFIA-UPDATE-2026-11",
+  "schema": "tortipos-update-manifest/v1",
+  "signature": "4wP75o4dC+O8OSaav2TqX/ROAWl1ElBrNc/ciaAhHBoWpNJkz58E31VsWp5F/10gztqpKJtv9PGPr2w0CQ0cCQ==",
   "signed": {
-    "version": "1.6.0",
-    "url_descarga": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/tag/v1.6.0",
     "artifacts": {
+      "linux": {
+        "qt_onedir": {
+          "sha256": "95e8123af3ed2d9c071ce8b660e5d56514ec3bbfe76ba576405c79cd14676f7b",
+          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.1/TORTIPOS-linux.zip"
+        }
+      },
       "win32": {
         "qt_onedir": {
-          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.0/TORTIPOS-windows.zip",
-          "sha256": "e9bc5f39e3f39a200626f0e2a5b6e11475a294dff727331d745f39e0998e60e0"
+          "sha256": "4e18ae4a98431ef984e58576e7b27c17c6555f85cc2eac6fe28ac52cff106604",
+          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.1/TORTIPOS-windows.zip"
         }
       }
-    }
-  },
-  "signature": "HjCu+zSaZaQl+Y0byJ6bqcob9NMegZJnGxXlWhQ+yI21CfGfkOddO8axk5W5u/bsP7ADk7dYXEOfzSXHmlx8Dg=="
+    },
+    "url_descarga": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/tag/v1.6.1",
+    "version": "1.6.1"
+  }
 }
