@@ -2,7 +2,7 @@
   "algorithm": "Ed25519",
   "key_id": "ISOMORFIA-UPDATE-2026-11",
   "schema": "tortipos-update-manifest/v1",
-  "signature": "w56Tx5X0AtAwc4cyL/4+yRg5UAAzA6BlKtovqesAImu5PTAqAtOU4bTI6VEoMiPEv+kngxkJ5lJqyko53uDdBg==",
+  "signature": "Z3/P4HEb9z3H/uKo3QuqqvZco4bdzZa7Fj64u+5Hq0JdCNXtKdkDUn1kqiOHHtckcICXvzddFj9/35B98iAFCg==",
   "signed": {
     "artifacts": {
       "linux": {
@@ -24,15 +24,15 @@
           "linux": {
             "kind": "apt",
             "package": "maicito",
-            "version": "0.2.5"
+            "version": "0.2.6"
           },
           "win32": {
             "kind": "zip",
-            "sha256": "826d39644b6eaae3a46935fcf543742f2da27782890f91d173103cfe986c7563",
-            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/maicito-v0.2.5/MAICITO.zip"
+            "sha256": "7d65bf333769b27be4b87d1398d35274825912ccdf39f9e50bddcf97dd460330",
+            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/maicito-v0.2.6/MAICITO.zip"
           }
         },
-        "version": "0.2.5"
+        "version": "0.2.6"
       },
       "tortipos": {
         "artifacts": {
