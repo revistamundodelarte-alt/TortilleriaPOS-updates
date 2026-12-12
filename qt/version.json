@@ -2,19 +2,19 @@
   "algorithm": "Ed25519",
   "key_id": "ISOMORFIA-UPDATE-2026-11",
   "schema": "tortipos-update-manifest/v1",
-  "signature": "Z3/P4HEb9z3H/uKo3QuqqvZco4bdzZa7Fj64u+5Hq0JdCNXtKdkDUn1kqiOHHtckcICXvzddFj9/35B98iAFCg==",
+  "signature": "b2Y1IfzBZ6/UCCh4MmXpWOD+RnHd4Pm5odBK1yhWVLuPbrannGv+2wyNCkUiGBWyg13dnKg1k9fPFxrwU/GTDg==",
   "signed": {
     "artifacts": {
       "linux": {
         "qt_onedir": {
-          "sha256": "3bc554317c84e1eacfc09540e03d861ebb9fd7e3b668994c2dd6f6f27c5ce703",
-          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.10/TORTIPOS-linux.zip"
+          "sha256": "908984de33c5a573bf4bfc602150b8637064591a995690f0e61f1b76d3548aaa",
+          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.11/TORTIPOS-linux.zip"
         }
       },
       "win32": {
         "qt_onedir": {
-          "sha256": "9c09158f49f846ca9ca5876482255b6adc1144096c05b519308a1d6771af69e9",
-          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.10/TORTIPOS-windows.zip"
+          "sha256": "c5af63d67c35558ebbcb305a6bad61f1acad9fe3ce49fc275a838c97c0a06a2e",
+          "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.11/TORTIPOS-windows.zip"
         }
       }
     },
@@ -24,33 +24,33 @@
           "linux": {
             "kind": "apt",
             "package": "maicito",
-            "version": "0.2.6"
+            "version": "0.2.7"
           },
           "win32": {
             "kind": "zip",
-            "sha256": "7d65bf333769b27be4b87d1398d35274825912ccdf39f9e50bddcf97dd460330",
-            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/maicito-v0.2.6/MAICITO.zip"
+            "sha256": "e85bebdcf0b957aca29625a53f9972dfb346fb3a76482f6c8cdb299ee4143e86",
+            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/maicito-v0.2.7/MAICITO.zip"
           }
         },
-        "version": "0.2.6"
+        "version": "0.2.7"
       },
       "tortipos": {
         "artifacts": {
           "linux": {
             "kind": "apt",
             "package": "tortipos",
-            "version": "1.6.10-1"
+            "version": "1.6.11-1"
           },
           "win32": {
             "kind": "zip",
-            "sha256": "9c09158f49f846ca9ca5876482255b6adc1144096c05b519308a1d6771af69e9",
-            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.10/TORTIPOS-windows.zip"
+            "sha256": "c5af63d67c35558ebbcb305a6bad61f1acad9fe3ce49fc275a838c97c0a06a2e",
+            "url": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/download/v1.6.11/TORTIPOS-windows.zip"
           }
         },
-        "version": "1.6.10"
+        "version": "1.6.11"
       }
     },
-    "url_descarga": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/tag/v1.6.10",
-    "version": "1.6.10"
+    "url_descarga": "https://github.com/revistamundodelarte-alt/TortilleriaPOS-updates/releases/tag/v1.6.11",
+    "version": "1.6.11"
   }
 }
